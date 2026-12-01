@@ -14,7 +14,7 @@ Crecimiento y Arc corrieron en conjunto la Arc Acceleration Season, una acelerad
 
 Pagos, FX, crédito y activos tokenizados se están moviendo onchain, y Arc fue construida para esos flujos. La red lanzó su mainnet pública el 16 de septiembre, doce días antes del arranque del programa, por lo que la cohorte construyó sobre Arc desde sus primeras semanas en producción.
 
-América Latina es una de las regiones donde las stablecoins ya resuelven problemas cotidianos, desde cobrar y pagar entre países hasta administrar la tesorería de una pyme. Las startups de la región conocen esos problemas de primera mano, y por eso la convocatoria se enfocó en fintechs y compañías de IA que construyen para estos mercados.
+América Latina tiene una larga historia de inflación, devaluaciones y acceso desigual al sistema financiero. En ese recorrido, las stablecoins se volvieron una herramienta de uso diario. Son una forma de ahorrar, de acceder a una moneda que conserva su valor y de mover dinero entre países. Las startups de la región conocen esa demanda de primera mano, y por eso la convocatoria se enfocó en fintechs y compañías de IA que construyen para estos mercados.
 
 Sobre esa base, la temporada se diseñó con dos objetivos. El primero fue llevar a cada startup desde una primera integración hasta un producto en vivo sobre la mainnet de Arc. El segundo fue acelerar a cada compañía como negocio, en producto, go-to-market, pitch y preparación para inversores.
 
