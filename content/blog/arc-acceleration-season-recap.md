@@ -10,9 +10,17 @@ draft: false
 
 Crecimiento y Arc corrieron en conjunto la Arc Acceleration Season, una aceleradora de siete semanas, totalmente online, para startups fintech y de IA que construyen para mercados de América Latina sobre [Arc](https://www.arc.io/), la Layer-1 desarrollada por [Circle](https://www.circle.com/) para finanzas con stablecoins. Se desarrolló del 28 de septiembre al 13 de noviembre de 2026 y cerró con un Demo Day en vivo frente a un panel de inversores, ángeles y el equipo de Circle.
 
+## El punto de partida
+
+Pagos, FX, crédito y activos tokenizados se están moviendo onchain, y Arc fue construida para esos flujos. La red lanzó su mainnet pública el 16 de septiembre, doce días antes del arranque del programa, por lo que la cohorte construyó sobre Arc desde sus primeras semanas en producción.
+
+América Latina es una de las regiones donde las stablecoins ya resuelven problemas cotidianos, desde cobrar y pagar entre países hasta administrar la tesorería de una pyme. Las startups de la región conocen esos problemas de primera mano, y por eso la convocatoria se enfocó en fintechs y compañías de IA que construyen para estos mercados.
+
+Sobre esa base, la temporada se diseñó con dos objetivos. El primero fue llevar a cada startup desde una primera integración hasta un producto en vivo sobre la mainnet de Arc. El segundo fue acelerar a cada compañía como negocio, en producto, go-to-market, pitch y preparación para inversores.
+
 ## La convocatoria
 
-[Las postulaciones abrieron el 2 de septiembre](/es/blog/arc-acceleration-season) y cerraron el 22. La convocatoria apuntó a startups de pre-seed a seed, con un producto ya en el mercado y un negocio listo para crecer sobre Arc mientras la red salía a producción. Fueron seleccionadas 16 startups: A-Identity, Aomi Labs, Aqua0, Bitju, BUFI, Cycles Pay, DAMM Capital, DApps Factory, Fluuix, Lendoor, Masterlaw, MidatoPay, Slippay, Terralima, Trustless Work y Upscale. Pagos transfronterizos, cobros para comercios, tesorería para pymes, crédito, escrow, FX entre stablecoins e infraestructura para agentes de IA que pagan en USDC.
+[Las postulaciones abrieron el 2 de septiembre](/es/blog/arc-acceleration-season) y cerraron el 22. La convocatoria apuntó a startups de pre-seed a seed, con un producto ya en el mercado y un negocio listo para crecer sobre Arc. Fueron seleccionadas 16 startups: A-Identity, Aomi Labs, Aqua0, Bitju, BUFI, Cycles Pay, DAMM Capital, DApps Factory, Fluuix, Lendoor, Masterlaw, MidatoPay, Slippay, Terralima, Trustless Work y Upscale. Pagos transfronterizos, cobros para comercios, tesorería para pymes, crédito, escrow, FX entre stablecoins e infraestructura para agentes de IA que pagan en USDC.
 
 ![Las 16 startups de la Arc Acceleration Season](/images/blog/arc-recap-startups.jpg)
 
@@ -30,7 +38,9 @@ Todas las startups que completaron el programa tienen su producto deployado sobr
 
 Lendoor, que ya operaba en Celo dentro de la wallet de Lemon, desplegó todo su stack de crédito en Arc y completó un ciclo de préstamo. Aqua0 construyó fx402, una capa de FX para pagos entre agentes, y liquidó sus primeros pagos entre monedas. Bitju abrió depósitos en USDC sobre Arc para sus más de 2.500 usuarios. Masterlaw verificó sus primeros pagos de clientes externos. DApps Factory corrió más de 109.000 pagos en testnet y su primer lote en mainnet. Cycles Pay cerró la temporada con 852 wallets y USD 197.555 de TVL en Arc.
 
-La cohorte también empezó a conectarse entre sí. A-Identity cuenta a Slippay y a Trustless Work entre los primeros equipos externos que la usan en mainnet, y Aomi Labs está integrando la API de escrow de Trustless Work. Las startups siguen construyendo sobre Arc.
+Del lado del negocio, once startups lanzaron un producto o una funcionalidad nueva, siete cerraron alianzas o integraciones y cuatro se reunieron con inversores durante el programa.
+
+Crecimiento hizo más de 20 presentaciones desde su red, a inversores, fintechs de la región y potenciales design partners. La cohorte también empezó a conectarse entre sí. A-Identity cuenta a Slippay y a Trustless Work entre los primeros equipos externos que la usan en mainnet, y Aomi Labs está integrando la API de escrow de Trustless Work. Las startups siguen construyendo sobre Arc.
 
 ## El Demo Day
 
