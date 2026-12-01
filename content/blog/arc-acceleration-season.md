@@ -16,8 +16,6 @@ Estamos seleccionando una cohorte enfocada de negocios excepcionales, ya vivos y
 
 **Las aplicaciones cierran el 22 de septiembre.**
 
-[button:Aplicá a la Arc Acceleration Season](https://airtable.com/appGGpgjSlDjntK7k/pagAoXwWYkoVVGbuB/form)
-
 ## ¿Qué es la Arc Acceleration Season?
 
 Un programa estructurado y hands-on, diseñado para hacer crecer a tu startup sobre Arc: seis semanas para scopear, construir y lanzar la integración que lleva tu negocio a su próxima fase.
@@ -79,5 +77,3 @@ Sos buen fit si:
 - Anuncio de equipos seleccionados: 24 de septiembre de 2026
 - Arranque del programa: 28 de septiembre de 2026
 - Demo Day (online): primera semana de noviembre de 2026
-
-[button:Aplicar a la Arc Acceleration Season](https://airtable.com/appGGpgjSlDjntK7k/pagAoXwWYkoVVGbuB/form)
